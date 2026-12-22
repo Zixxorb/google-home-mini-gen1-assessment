@@ -27,9 +27,10 @@ redistributed here.
 
 - My own hardware. Software-only. No MITM against any production/home network.
 - The denial-of-service was **reported to Google before publication** (Bug Hunters issue
-  `599544219`, 2026-12-21; flagged out-of-scope per the VRP's DoS/EOL exclusions). See
-  [`DISCLOSURE-google-vrp.md`](DISCLOSURE-google-vrp.md). The device is end-of-life. Public
-  disclosure planned on/after 2027-03-21, coordinated.
+  `599544219`, 2026-12-21). Google reviewed and closed it as **Infeasible** — DoS is out of VRP
+  scope (they focus on confidentiality/integrity); the attack is availability-only and recoverable
+  by power-cycle. Published after that closure as responsible disclosure. See
+  [`DISCLOSURE-google-vrp.md`](DISCLOSURE-google-vrp.md). The device is end-of-life.
 - Everything here is analysis plus a DoS proof-of-concept — no weaponized exploit.
 
 ## Findings

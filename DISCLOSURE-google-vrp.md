@@ -57,14 +57,22 @@ end-of-life hardware.
 ## Reporter
 <your name / handle / contact>
 
-## Status
-Submitted to Google via Bug Hunters on 2026-12-21 — tracking issue
-**599544219** (issuetracker.google.com/issues/599544219). Flagged **out of scope** for the
-VRP (consistent with the program's standard exclusions for denial-of-service and/or end-of-life
-hardware). Logged as a good-faith vendor report; no reward expected.
+## Status — CLOSED (Infeasible)
+Reported to Google via Bug Hunters on 2026-12-21 — tracking issue **599544219**
+(issuetracker.google.com/issues/599544219). On 2026-12-21 the Google Bug Hunter Team reviewed it
+and closed it as **Infeasible** (status New → Infeasible, comment #3):
+
+> "the attack only affects the availability of the target device, resulting in a temporary denial
+> of service that is resolved by a power cycle. As a general rule, our Vulnerability Reward
+> Programs focus on vulnerabilities affecting confidentiality or integrity, and denial of service
+> attacks fall outside our scope."
+
+This matches the non-exploitability analysis above (availability-only, recoverable). No reward;
+no fix planned. Vendor review complete, so this write-up is published as responsible disclosure.
 
 ## Timeline
 - 2026-12-21 — Issue identified on own device during authorized self-testing.
-- 2026-12-21 — Reported to Google (Bug Hunters issue 599544219); flagged out-of-scope per VRP rules.
-- Planned coordinated public disclosure: on/after 2027-03-21 (~90 days), flexible — will defer if
-  Google requests. Public write-up withheld until then.
+- 2026-12-21 — Reported to Google (Bug Hunters issue 599544219).
+- 2026-12-21 — Google closed as **Infeasible** (DoS out of VRP scope; confidentiality/integrity
+  only).
+- 2026-12-21 — Public write-up released (repository made public) following the vendor's closure.
