@@ -38,6 +38,8 @@ redistributed here.
 | 2 | [Setup-mode attack surface + privilege + secure-boot map](attack-surface.md) | Informational |
 | 3 | Root-chain analysis — why each link holds (below) | Informational |
 
+A minimal DoS reproducer for finding #1 is in [`poc.py`](poc.py) (single oversized-`name` POST; recoverable by power-cycle).
+
 ## Device / firmware facts
 
 - Board `joplin-b4`, product `mushroom` (confirmed from the OTA updater-script asserts).
