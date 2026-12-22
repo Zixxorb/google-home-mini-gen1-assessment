@@ -57,7 +57,14 @@ end-of-life hardware.
 ## Reporter
 <your name / handle / contact>
 
+## Status
+Submitted to Google via Bug Hunters on 2026-12-21 — tracking issue
+**599544219** (issuetracker.google.com/issues/599544219). Flagged **out of scope** for the
+VRP (consistent with the program's standard exclusions for denial-of-service and/or end-of-life
+hardware). Logged as a good-faith vendor report; no reward expected.
+
 ## Timeline
-- <date> — Issue identified on own device during authorized self-testing.
-- <date> — Reported to Google.
-- (public write-up withheld pending vendor response.)
+- 2026-12-21 — Issue identified on own device during authorized self-testing.
+- 2026-12-21 — Reported to Google (Bug Hunters issue 599544219); flagged out-of-scope per VRP rules.
+- Planned coordinated public disclosure: on/after 2027-03-21 (~90 days), flexible — will defer if
+  Google requests. Public write-up withheld until then.
